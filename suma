@@ -1,0 +1,86 @@
+──────────────────────────────────────────
+[Section Background: #f9f9f9 or light grey]
+
+HEADER AREA:
+──────────────────────────────────────────
+Title: “Our Scan to BIM Workflow”
+→ Font: Bold, large (40–48px)
+→ Color: #1a1a1a
+→ Alignment: Center
+
+Subtitle (optional short intro):
+“Turning physical spaces into intelligent digital models through precision scanning and structured BIM delivery.”
+→ Font: Regular, 18px
+→ Color: #555
+→ Width: 60% (centered)
+
+──────────────────────────────────────────
+PROCESS FLOW AREA (4 STEPS):
+──────────────────────────────────────────
+Layout: Horizontal on desktop / vertical stack on mobile
+
+Each step in a **card** or **circle frame**:
+→ Shape: Rounded corners (border-radius: 16–24px)
+→ Background: white
+→ Padding: 32px
+→ Shadow: subtle soft (0 4px 10px rgba(0,0,0,0.05))
+→ Alignment: Centered icons and text
+
+Inside each step card:
+
+[Icon]
+→ Style: Line icon (2px weight)
+→ Color: #ff6724
+→ Size: 64–80px
+
+[Step Title]
+→ Font: Medium (20–22px)
+→ Color: #1a1a1a
+→ Margin-top: 12px
+
+[One-liner description]
+→ Font: Regular (16px)
+→ Color: #666
+→ Max width: 250px
+→ Center aligned
+
+───────────────
+Step Sequence:
+───────────────
+📡 **Capture**  
+"LiDAR & laser scanning for precise as-built capture."
+
+⚙️ **Process**  
+"Point cloud alignment and registration for clean, unified data."
+
+🔍 **Analyze**  
+"Quality checks to ensure geometric and spatial accuracy."
+
+🏗️ **Deliver**  
+"High-LOD BIM models ready for design and facility integration."
+
+→ Between steps: Use connecting arrows (→) in orange gradient (#ff6724 → #ff9b5e).
+
+──────────────────────────────────────────
+CTA AREA:
+──────────────────────────────────────────
+Background: White
+Alignment: Center
+
+Headline: “Ready to transform your site into a digital model?”
+→ Font: Semi-bold, 22px
+→ Margin-top: 40px
+
+Button: [Get a Consultation →]
+→ Button color: #ff6724
+→ Text color: white
+→ Hover: gradient (#ff6724 → #ff884d)
+→ Border radius: 50px
+→ Padding: 12px 28px
+→ Subtle drop shadow
+
+──────────────────────────────────────────
+Footer transition (optional):
+──────────────────────────────────────────
+Add a soft orange wave or gradient separator to transition smoothly into the next section (like FAQ or Testimonials).
+──────────────────────────────────────────
